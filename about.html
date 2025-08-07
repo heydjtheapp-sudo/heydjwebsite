@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hey DJ - Home</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #101010;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1f1f1f;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        img.logo {
+            width: 140px;
+            height: auto;
+        }
+        h1 {
+            color: #a259ff;
+            font-size: 2.8em;
+            margin: 20px 0 10px;
+        }
+        .tagline {
+            color: #00f0d1;
+            font-size: 1.3em;
+        }
+        .content {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .content h2 {
+            color: #00f0d1;
+        }
+        .content p {
+            font-size: 1.1em;
+            margin: 20px 0;
+        }
+        footer {
+            background-color: #1f1f1f;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #888;
+        }
+        a {
+            color: #a259ff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="heydj_logo_tealpurple.jpg" alt="Hey DJ Logo" class="logo">
+        <h1>Hey DJ</h1>
+        <div class="tagline">The first app where fans connect with DJs in real time</div>
+    </header>
+    <div class="content">
+        <h2>Follow. Request. Connect.</h2>
+        <p><strong>Hey DJ</strong> lets you follow your favorite DJs, send requests for your favorite songs, and interact with them live—whether they’re performing at an event or streaming online.</p>
+        <p>Be part of the music wherever it's happening.</p>
+
+        <h2>Support & Contact</h2>
+        <p>Questions or feedback? Reach out to us:</p>
+        <p><a href="mailto:support@heydjtheapp.com">support@heydjtheapp.com</a></p>
+        <p><a href="mailto:heydjtheapp@gmail.com">heydjtheapp@gmail.com</a></p>
+    </div>
+    <footer>
+        &copy; <span id="year"></span> Over6ftEntertainment. All rights reserved.<br>
+        Hey DJ is a trademark of Over6ftEntertainment.
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+
+<p style="text-align:center; margin-top:30px;">
+    <a href="index.html" style="
+        display: inline-block;
+        background-color: teal;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+    " onmouseover="this.style.backgroundColor='#008080AA';" onmouseout="this.style.backgroundColor='teal';">
+        &larr; Back to Home
+    </a>
+</p>
+
+</body>
+</html>
